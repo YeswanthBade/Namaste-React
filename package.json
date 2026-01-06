@@ -2,7 +2,6 @@
   "name": "namaste_react",
   "version": "1.0.0",
   "description": "This is namaste react course knowledge",
-  "main": "App.js",
   "scripts": {
     "test": "jest"
   },
@@ -24,5 +23,9 @@
   "homepage": "https://github.com/YeswanthBade/Namaste-React#readme",
   "devDependencies": {
     "parcel": "^2.16.3"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
   }
 }

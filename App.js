@@ -3,6 +3,8 @@
     <h1 id="heading">helloo worldddd using React</h1>
 </div>
 */
+import React from "react";
+import ReactDOM from "react-dom/client";
 
 const heading = React.createElement("h1",{id:"heading"},"helloo worldddd using react");
 const root = ReactDOM.createRoot(document.getElementById("root"));
