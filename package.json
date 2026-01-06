@@ -1,0 +1,28 @@
+{
+  "name": "namaste_react",
+  "version": "1.0.0",
+  "description": "This is namaste react course knowledge",
+  "main": "App.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YeswanthBade/Namaste-React.git"
+  },
+  "keywords": [
+    "yeswanth",
+    "react",
+    "namaste",
+    "react"
+  ],
+  "author": "Yeswanth Bade",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/YeswanthBade/Namaste-React/issues"
+  },
+  "homepage": "https://github.com/YeswanthBade/Namaste-React#readme",
+  "devDependencies": {
+    "parcel": "^2.16.3"
+  }
+}
